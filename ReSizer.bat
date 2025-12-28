@@ -1,0 +1,1 @@
+C:\Users\Astana\Desktop\MyPrograms\resize_images\.venv\Scripts\python.exe C:\Users\Astana\Desktop\MyPrograms\resize_images\image_resizer.py
